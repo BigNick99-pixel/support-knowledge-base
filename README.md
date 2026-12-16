@@ -15,3 +15,4 @@ Each article covers:
 - [Can't log in](cant-log-in.md)
 - [Reset email not arriving](reset-email-missing.md)
 - [App running slowly](slow-app.md)
+- [Can't upload claim documents](claim-documents-upload.md)
