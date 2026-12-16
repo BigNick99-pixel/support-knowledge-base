@@ -7,7 +7,7 @@ The customer sees an error message when trying to log in.
 - When did it last work?
 - What error message do you see?
 
-## Checks and fixes
+## Checks and Fixes
 1. Check the email or username is typed correctly and Caps Lock is off.
 2. Try a private browsing window.
 3. Reset the password using the "Forgot password" link.
