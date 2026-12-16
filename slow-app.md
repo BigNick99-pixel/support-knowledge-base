@@ -20,5 +20,5 @@ The customer has reported that the app is running slowly.
 ## When to escalate
 Escalate to the technical team if the app is still slow after these checks. Include the issue, when it started, the device, app version, account details and steps already tried.
 
-## Reply to the customer
+## Reply to customer
 Thank you for getting in touch, and sorry the app is running slowly. I've passed this to our technical team and will update you as soon as I hear back.
