@@ -1,6 +1,6 @@
 # Support Knowledge Base
 
-Hi, I'm Nicholas, an insurance claims handler expanding my skill set into technical support and troubleshooting
+Hi, I'm Nicholas, an insurance claims handler expanding my skill set into technical support and troubleshooting.
 
 This project is a set of troubleshooting articles for a fictional insurance app, written for support agents helping customers who are having problems with it.
 
