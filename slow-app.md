@@ -22,4 +22,5 @@ Escalate to the technical team if the app is still slow after these checks. Incl
 
 ## Reply to customer
 **If escalated:** Thank you for getting in touch, and sorry the app is running slowly. I've passed this to our technical team and will update you as soon as I hear back.
-**If resolved:** Thanks for your patience. I'm glad the app is running smoothly again. If it slows down again, let us know and we'll look into it further
+
+**If resolved:** Thanks for your patience. I'm glad the app is running smoothly again. If it slows down again, let us know and we'll look into it further.
