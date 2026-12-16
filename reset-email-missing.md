@@ -19,4 +19,4 @@ Escalate to the IT team if the email still hasn't arrived after these checks. In
 
 **If escalated:** Thank you for getting in touch. I've passed your details to our IT team to look into this, and I'll update you as soon as I hear back.
 
-**If resolved:** Thanks for trying those steps. Im Glad that the email came through. The reset link expires in 24 hours to its best to use it as soon as possible. If it happens again, just get in touch.
+**If resolved:** Thanks for trying those steps. Im glad that the email came through. The reset link expires in 24 hours so its best to use it as soon as possible. If it happens again, just get in touch.
