@@ -1,7 +1,7 @@
 # Reset email not arriving
 
 ## Symptoms 
-The customer requested a reset email which has not been sent into their inbox.
+The customer requested a password reset email but it hasn't arrived.
 
 ## Questions to ask
 - When did you request this reset?
